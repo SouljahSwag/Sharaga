@@ -6,11 +6,11 @@ using namespace std;
 
 int add(int a, int b)
 {
-    return a + b;
+    return a * b;
 }
 int subtract(int a, int b)
 {
-    return a - b;
+    return a / b;
 }
 
 int main()
@@ -21,14 +21,14 @@ int main()
 
         int a, b;
         char op;
-        cout << "Введите выражение(например: 5 + 3):";
+        cout << "Введите выражение(например: 5 * 3):";
         cin >> a >> op >> b;
 
-        if (op == '+') 
+        if (op == '*') 
         {
             cout << "Результат: " << add(a, b) << endl;
         }
-        else if (op == '-')
+        else if (op == '/')
         {
             cout << "Результат: " << subtract(a, b) << endl;
         }

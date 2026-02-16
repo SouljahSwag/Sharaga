@@ -6,11 +6,27 @@ using namespace std;
 
 int add(int a, int b)
 {
-    return a * b;
+    return a + b;
 }
 int subtract(int a, int b)
 {
+    return a - b;
+}
+int multu(int a, int b)
+{
+    return a * b;
+}
+double delenie(int a, int b)
+{
     return a / b;
+}
+double procent(int a, int b)
+{
+    return a % b;
+}
+double dop(int a, int b)
+{
+    return pow(a, b);
 }
 
 int main()
@@ -21,20 +37,33 @@ int main()
 
         int a, b;
         char op;
-        cout << "Введите выражение(например: 5 * 3):";
+        cout << "Введите выражение:";
         cin >> a >> op >> b;
 
-        if (op == '*') 
+        if (op == '+') 
         {
             cout << "Результат: " << add(a, b) << endl;
         }
-        else if (op == '/')
+        else if (op == '-')
         {
             cout << "Результат: " << subtract(a, b) << endl;
         }
-        else {
-            cout << "Ошибка: неподдерживаемая операция!" << endl;
+        if (op == '*')
+        {
+            cout << "Результат: " << multu(a, b) << endl;
         }
-        return 0;
+        if (op == '/')
+        {
+            cout << "Результат: " << delenie(a, b) << endl;
+        }
+        if (op == '%')
+        {
+            cout << "Результат: " << procent(a, b) << endl;
+        }
+        if (op == '^')
+        {
+            cout << "Результат: " << dop(a, b) << endl;
+        }
+      
 }
 
